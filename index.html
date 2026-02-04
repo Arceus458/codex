@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyage en Sardaigne — Guide & Budget</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-mark">S</span>
+        <div>
+          <strong>Voyage Sardaigne</strong>
+          <span>Italie · Méditerranée</span>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#cagliari">Cagliari</a></li>
+        <li><a href="#alghero">Alghero</a></li>
+        <li><a href="#costa-smeralda">Costa Smeralda</a></li>
+        <li><a href="#orgosolo">Orgosolo</a></li>
+        <li><a href="#maddalena">La Maddalena</a></li>
+        <li><a href="#budget">Budget</a></li>
+        <li><a href="#togaf">TOGAF</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <div>
+        <p class="eyebrow">Roadmap visuelle & planification intelligente</p>
+        <h1>Un voyage d'exception en Sardaigne</h1>
+        <p class="subtitle">
+          Créez votre itinéraire idéal : lieux incontournables, hébergements haut de gamme,
+          activités authentiques et budget maîtrisé.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#budget">Estimer mon budget</a>
+          <a class="btn ghost" href="#cagliari">Explorer les lieux</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <h3>5</h3>
+            <span>Destinations majeures</span>
+          </div>
+          <div>
+            <h3>25</h3>
+            <span>Photos immersives</span>
+          </div>
+          <div>
+            <h3>7</h3>
+            <span>Jours recommandés</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Conseil express</h2>
+        <p>La meilleure période : mai-juin ou septembre pour profiter du soleil et des plages sans affluence.</p>
+        <div class="tag-list">
+          <span class="tag">Plages turquoise</span>
+          <span class="tag">Cuisine locale</span>
+          <span class="tag">Randonnée & mer</span>
+        </div>
+        <div class="hero-highlight">
+          <span>⛰️</span>
+          <div>
+            <strong>Incontournable</strong>
+            <p>Parc national de La Maddalena, excursions bateau privées.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="planner" id="budget">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Planification & budget</p>
+          <h2>Estimez votre budget en temps réel</h2>
+          <p class="section-subtitle">
+            Choisissez votre transport, la durée et la destination. Le budget intègre vols/voiture/train,
+            hébergement, loisirs, restauration et extras locaux.
+          </p>
+        </div>
+        <div class="alert">
+          <strong>Astuce</strong>
+          <p>Réservez la voiture 2 mois à l'avance : -15% en moyenne sur la Sardaigne.</p>
+        </div>
+      </div>
+
+      <div class="planner-grid">
+        <form class="planner-form" id="budget-form">
+          <label>
+            Destination
+            <select id="destination">
+              <option value="cagliari">Cagliari & Sud</option>
+              <option value="alghero">Alghero & Nord-Ouest</option>
+              <option value="costa-smeralda">Costa Smeralda</option>
+              <option value="orgosolo">Orgosolo & Supramonte</option>
+              <option value="maddalena">La Maddalena</option>
+            </select>
+          </label>
+          <label>
+            Transport
+            <div class="radio-group">
+              <label><input type="radio" name="transport" value="vol" checked /> Vol</label>
+              <label><input type="radio" name="transport" value="voiture" /> Voiture</label>
+              <label><input type="radio" name="transport" value="train" /> Train</label>
+            </div>
+          </label>
+          <label>
+            Nombre de voyageurs
+            <input type="number" id="travellers" min="1" max="8" value="2" />
+          </label>
+          <label>
+            Durée (jours)
+            <input type="number" id="days" min="3" max="14" value="7" />
+          </label>
+          <label>
+            Budget cible (€)
+            <input type="number" id="target" min="500" max="10000" value="2500" />
+          </label>
+          <button type="submit" class="btn primary">Calculer mon budget</button>
+        </form>
+
+        <div class="planner-result" id="budget-result">
+          <div class="result-header">
+            <h3>Budget estimé</h3>
+            <p>Basé sur des prix moyens 2024/2025.</p>
+          </div>
+          <div class="result-total">
+            <span>Total</span>
+            <strong id="total">€ 0</strong>
+          </div>
+          <ul class="result-breakdown" id="breakdown"></ul>
+          <div class="result-footer">
+            <div>
+              <strong id="status">Optimisé</strong>
+              <p>Votre budget correspond à l'expérience premium.</p>
+            </div>
+            <a class="btn ghost" href="#togaf">Voir la méthode</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="places">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Incontournables</p>
+          <h2>Les lieux mythiques de Sardaigne</h2>
+          <p class="section-subtitle">Chaque section propose un itinéraire, un hôtel conseillé et des activités immanquables.</p>
+        </div>
+      </div>
+
+      <article class="place" id="cagliari">
+        <div class="place-info">
+          <h3>Cagliari & le Sud</h3>
+          <p>
+            Entre plages urbaines et ruelles historiques, Cagliari est la porte d'entrée parfaite.
+            Profitez de la marina, du quartier de Castello et des plages de Poetto.
+          </p>
+          <div class="place-details">
+            <div>
+              <h4>Hôtel conseillé</h4>
+              <p>Palazzo Doglio — luxe central avec spa et rooftop.</p>
+            </div>
+            <div>
+              <h4>Loisirs & visites</h4>
+              <p>Plage de Poetto, Bastion Saint-Rémy, excursion vers Villasimius.</p>
+            </div>
+            <div>
+              <h4>Budget journalier</h4>
+              <p>€ 190 / personne (hébergement + repas + activités).</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Cagliari plage" />
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Port de Cagliari" />
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80" alt="Cagliari ruelles" />
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80" alt="Cagliari coucher de soleil" />
+          <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=80" alt="Sardaigne plage" />
+        </div>
+      </article>
+
+      <article class="place" id="alghero">
+        <div class="place-info">
+          <h3>Alghero & Nord-Ouest</h3>
+          <p>
+            Ville fortifiée et ambiance catalane : Alghero séduit par ses remparts, ses criques et ses vins.
+            À proximité, la grotte de Neptune offre un spectacle minéral unique.
+          </p>
+          <div class="place-details">
+            <div>
+              <h4>Hôtel conseillé</h4>
+              <p>Hotel Catalunya — vue mer, accès direct au centre historique.</p>
+            </div>
+            <div>
+              <h4>Loisirs & visites</h4>
+              <p>Grotte de Neptune, Capo Caccia, balade nocturne sur les remparts.</p>
+            </div>
+            <div>
+              <h4>Budget journalier</h4>
+              <p>€ 175 / personne (hébergement + repas + activités).</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="Alghero remparts" />
+          <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80" alt="Alghero mer" />
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Grotte Neptune" />
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Capo Caccia" />
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80" alt="Vieille ville Alghero" />
+        </div>
+      </article>
+
+      <article class="place" id="costa-smeralda">
+        <div class="place-info">
+          <h3>Costa Smeralda</h3>
+          <p>
+            L'icône chic de la Sardaigne : plages d'émeraude, ports glamour et restaurants d'exception.
+            Le spot idéal pour une expérience premium.
+          </p>
+          <div class="place-details">
+            <div>
+              <h4>Hôtel conseillé</h4>
+              <p>Hotel Cala di Volpe — luxe emblématique, accès privé aux criques.</p>
+            </div>
+            <div>
+              <h4>Loisirs & visites</h4>
+              <p>Porto Cervo, beach club à Liscia Ruja, snorkeling à Capriccioli.</p>
+            </div>
+            <div>
+              <h4>Budget journalier</h4>
+              <p>€ 260 / personne (hébergement + repas + activités).</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80" alt="Costa Smeralda plage" />
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80" alt="Eaux turquoise" />
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Crique" />
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80" alt="Porto Cervo" />
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Sunset costa" />
+        </div>
+      </article>
+
+      <article class="place" id="orgosolo">
+        <div class="place-info">
+          <h3>Orgosolo & Supramonte</h3>
+          <p>
+            Au cœur montagneux de l'île, Orgosolo séduit par ses fresques murales et ses paysages sauvages.
+            Idéal pour randonnées, culture locale et authenticité.
+          </p>
+          <div class="place-details">
+            <div>
+              <h4>Hôtel conseillé</h4>
+              <p>Su Gologone — boutique-hôtel artistique en pleine nature.</p>
+            </div>
+            <div>
+              <h4>Loisirs & visites</h4>
+              <p>Randonnée à Cala Luna, fresques d'Orgosolo, canyoning dans le Supramonte.</p>
+            </div>
+            <div>
+              <h4>Budget journalier</h4>
+              <p>€ 160 / personne (hébergement + repas + activités).</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Supramonte" />
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Orgosolo murals" />
+          <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=80" alt="Randonnée" />
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Canyon" />
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="Nature" />
+        </div>
+      </article>
+
+      <article class="place" id="maddalena">
+        <div class="place-info">
+          <h3>Parc national de La Maddalena</h3>
+          <p>
+            Archipel aux eaux cristallines, plages immaculées et spots snorkeling.
+            L'excursion en bateau reste l'expérience signature.
+          </p>
+          <div class="place-details">
+            <div>
+              <h4>Hôtel conseillé</h4>
+              <p>Grand Hotel Resort Ma&Ma — luxe discret, spa et navettes privées.</p>
+            </div>
+            <div>
+              <h4>Loisirs & visites</h4>
+              <p>Excursion bateau, plage de Cala Corsara, plongée et kayak transparent.</p>
+            </div>
+            <div>
+              <h4>Budget journalier</h4>
+              <p>€ 230 / personne (hébergement + repas + activités).</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="La Maddalena" />
+          <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80" alt="Eaux claires" />
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80" alt="Cala Corsara" />
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="Bateau" />
+          <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80" alt="Snorkeling" />
+        </div>
+      </article>
+    </section>
+
+    <section class="methodology" id="togaf">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Méthodologie & gouvernance</p>
+          <h2>Diagramme TOGAF + cycle en V</h2>
+          <p class="section-subtitle">
+            La conception du voyage suit le cycle TOGAF (ADM) avec validation en V pour sécuriser les décisions.
+          </p>
+        </div>
+      </div>
+
+      <div class="methodology-grid">
+        <div class="togaf-card">
+          <h3>TOGAF ADM — Planification du voyage</h3>
+          <div class="togaf-diagram">
+            <div class="togaf-node">Préliminaire</div>
+            <div class="togaf-node">Vision</div>
+            <div class="togaf-node">Business</div>
+            <div class="togaf-node">Applications</div>
+            <div class="togaf-node">Données</div>
+            <div class="togaf-node">Technologie</div>
+            <div class="togaf-node">Opportunités</div>
+            <div class="togaf-node">Migration</div>
+            <div class="togaf-node">Gouvernance</div>
+            <div class="togaf-node">Changement</div>
+          </div>
+          <ul class="method-list">
+            <li><strong>Vision</strong> : définir l'expérience Sardaigne premium.</li>
+            <li><strong>Business</strong> : fixer budget, durée, attentes de confort.</li>
+            <li><strong>Technologie</strong> : sélectionner transport, outils de réservation.</li>
+            <li><strong>Gouvernance</strong> : valider hôtels, prestataires et sécurité.</li>
+          </ul>
+        </div>
+
+        <div class="vcycle-card">
+          <h3>Cycle en V — Validation progressive</h3>
+          <div class="vcycle">
+            <div>
+              <div class="vstep">Expression du besoin</div>
+              <div class="vstep">Spécifications</div>
+              <div class="vstep">Conception générale</div>
+              <div class="vstep">Conception détaillée</div>
+            </div>
+            <div class="vcenter">⇩ Validation ⇩</div>
+            <div>
+              <div class="vstep">Tests unitaires (activité)</div>
+              <div class="vstep">Tests d'intégration (itinéraire)</div>
+              <div class="vstep">Recette (expérience sur place)</div>
+              <div class="vstep">Bilan & amélioration</div>
+            </div>
+          </div>
+          <p class="vcycle-note">
+            Chaque phase est validée avant de passer à la suivante pour garantir une expérience fluide et réaliste.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Voyage Sardaigne</strong>
+      <p>Guide premium & budget réaliste. © 2025</p>
+    </div>
+    <a class="btn ghost" href="#top">Retour en haut</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
